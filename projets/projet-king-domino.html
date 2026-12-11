@@ -1,77 +1,65 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explication de mon projet de développement du jeu de King Domino codé en Python par Semih Avci.">
-    <title>Projet Python : King Domino - Semih Avci</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="../themes/projet-detail.css">
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Domino · Semih Avci</title>
+<meta name="description" content="King Domino — Portfolio de Semih Avci, étudiant en BUT Réseaux et Télécommunications, parcours cybersécurité, à l’IUT Clermont Auvergne.">
+<meta name="theme-color" content="#03070b"><link rel="icon" href="../assets/sa.svg">
+<link rel="preload" href="../assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css"><script defer src="../assets/site.js"></script>
 </head>
-<body class="project-detail-body">
-    
-    <canvas id="gold-particles"></canvas>
-    <div class="cursor-glow" id="cursorGlow"></div>
-
-    <div class="main-container">
-        
-        <header class="project-header-simple">
-            <div class="back-btn-container">
-                <a href="../projets.html" class="back-link">&larr; Retour aux projets</a>
-            </div>
-
-            <h1 class="page-title">King Domino<span class="dot">.</span></h1>
-            <span class="subtitle-instruction">Programmation Python</span>
-        </header>
-
-        <section class="featured-card">
-            <h2 class="card-title">1. Contexte du Projet</h2>
-            <p class="card-text">
+<body class="inside"><a class="skip" href="#main">Aller au contenu</a>
+<header class="top wrap">
+ <a href="../index.html" class="brand" aria-label="Semih Avci, accueil"><svg viewBox="0 0 78 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#f3f8fc" d="M40 3H16C9 3 4 8 4 14s4 10 11 10h10c4 0 3 5-1 5H5l-5 8h24c7 0 12-5 12-12 0-5-4-9-10-9H16c-4 0-3-5 1-5h18ZM31 37 51 3h8l14 34H62L54 15 41 37Z"/><circle cx="51" cy="33" r="4.5" fill="#50ede0"/></svg></a>
+ <nav id="nav" class="glass" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../projets.html" aria-current="page">Projets</a><a href="../competences.html">Compétences</a><a href="../parcours.html">Parcours</a><a href="../apropos.html">À propos</a></nav>
+ <div class="controls"><a class="pill glass contact" href="../contact.html"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a>
+ <button class="burger glass" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></header><main id="main"><article class="wrap case"><div class="main-container">
+<header class="project-header-simple">
+<div class="back-btn-container">
+<a class="back-link" href="../projets.html">Tous les projets</a>
+</div>
+<h1 class="page-title">King Domino<span class="dot">.</span></h1>
+<span class="subtitle-instruction">Programmation Python</span>
+</header>
+<section class="featured-card">
+<h2 class="card-title">Contexte du Projet</h2>
+<p class="card-text">
                 Ce projet a été réalisé dans le cadre de mon cursus académique. L'objectif était de développer une version numérique complète du célèbre jeu de société <strong>King Domino</strong>.
-                <br><br>
-                <strong>Les règles du jeu :</strong><br>
+                <br/><br/>
+<strong>Les règles du jeu :</strong><br/>
                 Le but est de construire un royaume de 5x5 cases en connectant des dominos (Forêt, Prairie, Mer, etc.). Pour poser un domino, elle doit obligatoirement toucher une case du même type, tout en respectant les limites de la grille.
-                <br><br>
-                <strong>L'enjeu technique :</strong><br>
+                <br/><br/>
+<strong>L'enjeu technique :</strong><br/>
                 Au-delà du jeu, ce projet visait à valider nos compétences en manipulation de structures de données à l'aide des matrices, tout en optimisant la complexité des codes et en se répartissant la tâche.
             </p>
-        </section>
-
-        <section class="work-section">
-            <div class="featured-card" style="margin-bottom: 30px;">
-                <h2 class="card-title">2. Travail Fourni</h2>
-                <div class="card-text">
+</section>
+<section class="work-section">
+<div class="featured-card">
+<h2 class="card-title">Travail Fourni</h2>
+<div class="card-text">
                     Nous avons travaillé en binôme en séparant le code en plusieurs modules distincts pour faciliter la collaboration.
-                    <br><br>
-                    <strong>Répartition des tâches :</strong>
-                    <ul>
-                        <li><strong>Mon Binôme :</strong> S'est occupé de la gestion des données (Création du royaume, pioche de domino) et de la boucle principale du jeu (Parties A, C, E).</li>
-                        <li><strong>Moi (Semih) :</strong> Je me suis occupé du moteur de l'application, ce qui inclut les règles de placement des dominos et l'algorithme de calcul des scores (Parties B, D, F).</li>
-                    </ul>
-                </div>
-                <div class="tech-tags">
-                    <span>Python Avancé</span>
-                    <span>Matrices 2D</span>
-                    <span>Récursivité</span>
-                    <span>Algorithmique</span>
-                </div>
-            </div>
-
-            <div class="code-modules-container">
-
-                <div class="code-module binome-module">
-                    <details>
-                        <summary class="module-header">
-                            <h3>Partie A : Gestion du royaume <span class="badge-binome">CODE BINÔME</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">Initialisation des structures de données (Matrices). (Cliquer pour dérouler)</span>
-                        </summary>
-                        
-                        <div class="code-window">
-                            <pre><code class="language-python">
+                    <br/><br/>
+<strong>Répartition des tâches :</strong>
+<ul>
+<li><strong>Mon Binôme :</strong> S'est occupé de la gestion des données (Création du royaume, pioche de domino) et de la boucle principale du jeu (Parties A, C, E).</li>
+<li><strong>Moi (Semih) :</strong> Je me suis occupé du moteur de l'application, ce qui inclut les règles de placement des dominos et l'algorithme de calcul des scores (Parties B, D, F).</li>
+</ul>
+</div>
+<div class="tech-tags">
+<span>Python Avancé</span>
+<span>Matrices 2D</span>
+<span>Récursivité</span>
+<span>Algorithmique</span>
+</div>
+</div>
+<div class="code-modules-container">
+<div class="code-module binome-module">
+<details>
+<summary class="module-header">
+<h3>Partie A : Gestion du royaume <span class="badge-binome">CODE BINÔME</span></h3>
+<span>Initialisation des structures de données (Matrices). (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<pre><code class="language-python">
 import copy
 import random
 
@@ -81,7 +69,7 @@ def creerRoyaume(taille=7):
     sauf la case centrale qui contient 'CH' (Château).
     """</span>
     
-    <span class="code-comment"># Correction : &lt; au lieu de < </span>
+    <span class="code-comment"># Correction : &lt; au lieu de &lt; </span>
     if taille &lt; 0 or taille % 2 == 0:  
         print("Impossible de créer un royaume : 'taille' est pair ou négatif")
         return None 
@@ -138,19 +126,17 @@ def afficherRoyaume(royaume, joueur="A", vide="  "):
         print("|")  
     print()
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie B : Gestion du placement <span class="badge-me">MON CODE</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">Gestion du positionnement des dominos et respect des règles du jeu. (Cliquer pour dérouler)</span>
-                        </summary>
-
-                        <div class="code-window">
-                            <pre><code class="language-python">
+</div>
+</details>
+</div>
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie B : Gestion du placement <span class="badge-me">MON CODE</span></h3>
+<span>Gestion du positionnement des dominos et respect des règles du jeu. (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<pre><code class="language-python">
 from A_gestion_royaume import * def partie_droite_domino(posL, posC, dir):
     <span class="code-docstring">"""
     Calcule les coordonnées de la deuxième moitié du domino 
@@ -225,7 +211,7 @@ def voisinages(royaume, posL, posC, libres=False):
     taille_roy = len(royaume)
 
     <span class="code-comment"># Vérification simplifiée des 4 directions</span>
-    # Correction : &lt; au lieu de <
+    # Correction : &lt; au lieu de &lt;
     if posL &lt; taille_roy - 1: voisins.append((posL+1, posC)) <span class="code-comment"># Haut</span>
     if posL &gt; 0: voisins.append((posL-1, posC)) <span class="code-comment"># Bas</span>
     if posC &gt; 0: voisins.append((posL, posC-1)) <span class="code-comment"># Gauche</span>
@@ -233,19 +219,17 @@ def voisinages(royaume, posL, posC, libres=False):
             
     return voisins
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module binome-module">
-                    <details>
-                        <summary class="module-header">
-                            <h3>Partie C : Gestion de la pioche des dominos <span class="badge-binome">CODE BINÔME</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">Chargement des données en format CSV et tirage aléatoire des dominos. (Cliquer pour dérouler)</span>
-                        </summary>
-
-                        <div class="code-window">
-                            <pre><code class="language-python">
+</div>
+</details>
+</div>
+<div class="code-module binome-module">
+<details>
+<summary class="module-header">
+<h3>Partie C : Gestion de la pioche des dominos <span class="badge-binome">CODE BINÔME</span></h3>
+<span>Chargement des données en format CSV et tirage aléatoire des dominos. (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<pre><code class="language-python">
 import random
 import csv
 
@@ -315,19 +299,17 @@ def afficher_choix_ou_depot(dico):
     for i in range(1, 5):
         print(i, "- Domino", dico[i][0], "Joueur", dico[i][1])
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie D : Gestion des joueurs & IA <span class="badge-me">MON CODE</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">Système d'interaction avec l'utilisateur et IA classique. (Cliquer pour dérouler)</span>
-                        </summary>
-
-                        <div class="code-window">
-                            <pre><code class="language-python">
+</div>
+</details>
+</div>
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie D : Gestion des joueurs &amp; IA <span class="badge-me">MON CODE</span></h3>
+<span>Système d'interaction avec l'utilisateur et IA classique. (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<pre><code class="language-python">
 from B_gestion_dominos import *
 import random
 
@@ -410,19 +392,17 @@ def pose_domino(royaume, cases_libres, domino, dico_configurations, joueur):
     elif dico_configurations[joueur] == 'r':
         pose_domino_random(royaume, cases_libres, domino, joueur)
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module binome-module">
-                    <details>
-                        <summary class="module-header">
-                            <h3>Partie E : Tour de jeu <span class="badge-binome">CODE BINÔME</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">Contrôle de l'enchaînement des tours et du choix des dominos. (Cliquer pour dérouler)</span>
-                        </summary>
-
-                        <div class="code-window">
-                            <pre><code class="language-python">
+</div>
+</details>
+</div>
+<div class="code-module binome-module">
+<details>
+<summary class="module-header">
+<h3>Partie E : Tour de jeu <span class="badge-binome">CODE BINÔME</span></h3>
+<span>Contrôle de l'enchaînement des tours et du choix des dominos. (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<pre><code class="language-python">
 from B_gestion_dominos import *
 from C_pile_dominos import *
 from D_gestion_joueurs import *
@@ -512,22 +492,20 @@ def premier_tour(liste_dominos, joueurs, configurations):
     depot = choix.copy()
     return depot, choix
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie F : Calcul des scores <span class="badge-me">MON CODE</span></h3>
-                            <span style="display:block; margin-top:5px; font-style:italic; font-size:0.9rem;">L'algorithme qui calcule les points par groupe de paysages. (Cliquer pour dérouler)</span>
-                        </summary>
-
-                        <div class="code-window">
-                            <div class="explanation-box">
-                                <strong>Concept clé :</strong> La fonction <code>couronnes_zone</code> s'appelle elle-même (récursivité) pour explorer toutes les cases voisins d'un même type, jusqu'à ce qu'il n'y ait plus de voisins identiques.
+</div>
+</details>
+</div>
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie F : Calcul des scores <span class="badge-me">MON CODE</span></h3>
+<span>L'algorithme qui calcule les points par groupe de paysages. (Cliquer pour dérouler)</span>
+</summary>
+<div class="code-window">
+<div class="explanation-box">
+<strong>Concept clé :</strong> La fonction <code>couronnes_zone</code> s'appelle elle-même (récursivité) pour explorer toutes les cases voisins d'un même type, jusqu'à ce qu'il n'y ait plus de voisins identiques.
                             </div>
-                            <pre><code class="language-python">
+<pre><code class="language-python">
 from E_tour_de_jeu import *
 import random
 
@@ -627,137 +605,35 @@ def jeu_complet():
     gagnant = scores.index(max_score)
     print("Le joueur gagnant est :", gagnant + 1)
                             </code></pre>
-                        </div>
-                    </details>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="featured-card" style="margin-top: 60px;">
-            <h2 class="card-title">3. Difficultés Rencontrées</h2>
-            <p class="card-text">
-                <strong>1. Le code récursive (Partie F) :</strong><br>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="featured-card">
+<h2 class="card-title">Difficultés Rencontrées</h2>
+<p class="card-text">
+<strong>1. Le code récursive (Partie F) :</strong><br/>
                 La difficulté majeure a été de concevoir l'algorithme de calcul des points. Il fallait s'assurer que la fonction ne tourne pas en boucle infinie en visitant les mêmes cases. J'ai résolu cela en passant une liste `cases_visitees` en paramètre de l'appel récursif dans la fonction <code>couronnes_zone</code>.
-                <br><br>
-                <strong>2. Gestion des coordonnées :</strong><br>
+                <br/><br/>
+<strong>2. Gestion des coordonnées :</strong><br/>
                 Manipuler des matrices (Ligne, Colonne) est parfois très difficile par rapport aux coordonnées classiques que l'on connait en maths (X, Y), ce qui a causé quelques bugs de placement au début (Par exemple : nous avons eu une inversion des lignes et des colonnes).
-                <br><br>
-                <strong>3. Fusion du code :</strong><br>
+                <br/><br/>
+<strong>3. Fusion du code :</strong><br/>
                 Travailler en binôme a nécessité une rigueur sur les noms de chaque fonctions pour que ma partie soit parfaitement cohérente avec celui de mon binôme.
             </p>
-        </section>
-
-        <section class="featured-card">
-            <h2 class="card-title">4. Résultats</h2>
-            <p class="card-text">
-                <strong>Le produit final :</strong><br>
+</section>
+<section class="featured-card">
+<h2 class="card-title">Résultats</h2>
+<p class="card-text">
+<strong>Le produit final :</strong><br/>
                 Le jeu est entièrement fonctionnel. On peut jouer à deux joueurs (humains) ou contre une IA qui joue de manière aléatoire. Le calcul des scores est instantané et correct, respectant toutes les règles officielles du King Domino.
-                <br><br>
-                <strong>Compétences acquises :</strong><br>
+                <br/><br/>
+<strong>Compétences acquises :</strong><br/>
                 Ce projet m'a appris manipuler des matrices 2D et à comprendre concrètement l'intérêt de la récursivité pour les algorithmes de parcours de zone.
             </p>
-        </section>
-
-        <div class="project-footer">
-            <a href="../projets.html" class="btn-cv ripple-btn">Retour aux projets</a>
-        </div>
-
-    </div>
-    
-<footer class="site-footer">
-    <p>&copy; 2026 Avci Semih. Tous droits réservés.</p>
-</footer>
-
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-        /* 1. EFFET RIPPLE SUR LES BOUTONS */
-        const buttons = document.querySelectorAll('.btn-cv, .back-link');
-        buttons.forEach(btn => {
-            btn.addEventListener('click', function(e) {
-                const rect = this.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                const ripple = document.createElement('span');
-                ripple.style.left = `${x}px`;
-                ripple.style.top = `${y}px`;
-                ripple.className = 'ripple';
-                this.appendChild(ripple);
-                setTimeout(() => ripple.remove(), 600);
-            });
-        });
-
-        /* 2. LUEUR DU CURSEUR */
-        const cursorGlow = document.getElementById('cursorGlow');
-        if(cursorGlow) {
-            document.addEventListener('mousemove', (e) => {
-                cursorGlow.style.left = e.clientX + 'px';
-                cursorGlow.style.top = e.clientY + 'px';
-            });
-        }
-
-        /* 3. PARTICULES DORÉES EN ARRIÈRE-PLAN */
-        const canvas = document.getElementById('gold-particles');
-        if(canvas) {
-            const ctx = canvas.getContext('2d');
-            let particlesArray = [];
-
-            function resizeCanvas() {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-            }
-            window.addEventListener('resize', resizeCanvas);
-            resizeCanvas();
-
-            class Particle {
-                constructor() {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.size = Math.random() * 1.5; 
-                    this.speedX = Math.random() * 0.5 - 0.25; 
-                    this.speedY = Math.random() * -1 - 0.2;   
-                    this.color = 'rgba(212, 175, 55, ' + (Math.random() * 0.5 + 0.2) + ')';
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-                    if (this.y < 0) {
-                        this.y = canvas.height;
-                        this.x = Math.random() * canvas.width;
-                    }
-                    if (this.x < 0 || this.x > canvas.width) {
-                        this.speedX *= -1;
-                    }
-                }
-                draw() {
-                    ctx.fillStyle = this.color;
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-            }
-
-            function initParticles() {
-                particlesArray = [];
-                const numberOfParticles = Math.floor((canvas.width * canvas.height) / 15000);
-                for (let i = 0; i < numberOfParticles; i++) {
-                    particlesArray.push(new Particle());
-                }
-            }
-
-            function animateParticles() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                for (let i = 0; i < particlesArray.length; i++) {
-                    particlesArray[i].update();
-                    particlesArray[i].draw();
-                }
-                requestAnimationFrame(animateParticles);
-            }
-
-            initParticles();
-            animateParticles();
-        }
-    });
-</script>
-</body>
-</html>
+</section>
+<div class="project-footer">
+<a class="btn-cv ripple-btn" href="../projets.html">Retour aux projets</a>
+</div>
+</div></article></main><footer class="wrap"><div class="footer-links"><a href="../experience.html">Expériences</a><a href="../certifications.html">Certifications</a><a href="../divers.html">Passions</a><a href="../contact.html">Contact</a></div><div class="socials"><a href="https://github.com/semih-avci" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 6 1 12.1c0 4.9 3.1 9 7.5 10.5.5.1.7-.2.7-.5v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.2-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1 1.8-.5 3.8-.5 5.6 0 2.1-1.4 3-1.1 3-1.1.7 1.5.3 2.7.2 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.7.5C19.9 21 23 17 23 12.1 23 6 18.1 1 12 1Z"/></svg></a><a href="https://www.linkedin.com/in/semih-avci-b409b739b" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 2h14c2 0 3 1 3 3v14c0 2-1 3-3 3H5c-2 0-3-1-3-3V5c0-2 1-3 3-3Zm.4 8v9h3v-9Zm1.5-5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10.4 10v9h3v-5c0-2.6 3.1-2.8 3.1 0v5h3v-5.5c0-4.9-4.6-4.4-6.1-2.4V10Z"/></svg></a><a href="mailto:semih.avci@etu.uca.fr" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></div><small>© 2026 Semih Avci</small></footer></body></html>

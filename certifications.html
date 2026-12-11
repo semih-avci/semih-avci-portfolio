@@ -1,131 +1,15 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Découvrez les certifications, badges et formations validées de Semih Avci en réseaux et cybersécurité.">
-    <title>Certifications &amp; Formations - Avci Semih</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="themes/projets.css?v=20261105-unifie">
-    <link rel="stylesheet" href="themes/certifications.css?v=20261105-unifie">
-    <link rel="stylesheet" href="themes/navigation.css?v=20261105-unifie">
-    <script defer src="scripts/navigation.js?v=20261105-unifie"></script>
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certifications · Semih Avci</title>
+<meta name="description" content="Certifications — Portfolio de Semih Avci, étudiant en BUT Réseaux et Télécommunications, parcours cybersécurité, à l’IUT Clermont Auvergne.">
+<meta name="theme-color" content="#03070b"><link rel="icon" href="assets/sa.svg">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css"><script defer src="assets/site.js"></script>
 </head>
-<body class="site-layout certifications-page certifications-home-page">
-
-    <canvas id="gold-particles" aria-hidden="true"></canvas>
-    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-
-    <nav class="navbar" aria-label="Navigation principale">
-        <a href="index.html" class="nav-brand" aria-label="Retour à l'accueil">
-            <img src="images/logosemih.png" alt="Logo Avci Semih" class="nav-logo-img">
-        </a>
-
-        <input type="checkbox" id="nav-toggle" class="nav-toggle">
-        <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu">
-            <span></span><span></span><span></span>
-        </label>
-
-        <div class="nav-links">
-            <a href="index.html">Accueil</a>
-            <a href="apropos.html">À propos</a>
-            <a href="parcours.html">Parcours</a>
-            <a href="experience.html">Expérience</a>
-            <a href="competences.html">Compétences</a>
-            <a href="projets.html">Projets</a>
-            <a href="certifications.html" class="active" aria-current="page">Certifications</a>
-            <a href="divers.html">Divers</a>
-            <a href="contact.html">Contact</a>
-            <a href="CV_AVCI_Semih.jpeg" target="_blank" rel="noopener" class="btn-cv-mobile">Mon CV</a>
-        </div>
-
-        <a href="CV_AVCI_Semih.jpeg" target="_blank" rel="noopener" class="btn-cv-desktop ripple-btn">Mon CV</a>
-    </nav>
-
-    <main class="main-container certifications-container site-page">
-        <header class="page-header certifications-header site-header">
-            <h1 class="page-title">Mes Certifications</h1>
-            <div class="subtitle-instruction">Certifications, badges &amp; formations validées</div>
-        </header>
-        <p class="header-intro">Cet espace rassemble mes certifications et formations professionnelles en réseaux et cybersécurité. Chaque organisme dispose de sa propre page afin de présenter clairement les compétences développées et les justificatifs obtenus.</p>
-
-        <nav class="certification-tabs" aria-label="Rubriques des certifications">
-            <a href="certifications.html" class="active" aria-current="page">Vue d'ensemble</a>
-            <a href="certifications/fortinet-nse.html">Fortinet NSE</a>
-        </nav>
-
-        <section class="certifications-summary reveal-card" aria-label="Résumé des certifications">
-            <div class="summary-item">
-                <strong>1</strong>
-                <span>Parcours disponible</span>
-            </div>
-            <div class="summary-item">
-                <strong>2</strong>
-                <span>Cours validés</span>
-            </div>
-            <div class="summary-item">
-                <strong>PDF</strong>
-                <span>Justificatifs consultables</span>
-            </div>
-        </section>
-
-        <section class="certification-paths" aria-labelledby="paths-title">
-            <div class="section-heading">
-                <p class="section-kicker">Par organisme</p>
-                <h2 id="paths-title">Parcours disponibles</h2>
-                <p>Sélectionnez un parcours pour consulter le détail des formations, les compétences associées et les certificats obtenus.</p>
-            </div>
-
-            <article class="path-card fortinet-path reveal-card">
-                <div class="path-content">
-                    <div class="path-topline">
-                        <span class="path-status"><span aria-hidden="true">●</span> Parcours actif</span>
-                        <span class="path-count">2 cours validés</span>
-                    </div>
-                    <p class="path-provider">Fortinet Training Institute</p>
-                    <h3>Fortinet NSE</h3>
-                    <p class="path-description">Un parcours progressif allant des fondamentaux de la cybersécurité et du cloud à l'introduction aux pare-feu de nouvelle génération.</p>
-
-                    <div class="path-milestones" aria-label="Étapes validées du parcours Fortinet">
-                        <span>NSE 1</span>
-                        <i aria-hidden="true"></i>
-                        <span>NSE 2</span>
-                    </div>
-
-                    <div class="certificate-tags" aria-label="Thématiques du parcours">
-                        <span>Cybersécurité</span>
-                        <span>Cloud</span>
-                        <span>NGFW</span>
-                    </div>
-
-                    <a class="certificate-button ripple-btn" href="certifications/fortinet-nse.html">Découvrir le parcours <span aria-hidden="true">→</span></a>
-                </div>
-
-                <div class="path-visual" aria-hidden="true">
-                    <div class="provider-mark">F</div>
-                    <span>Fortinet</span>
-                    <small>Training Institute</small>
-                </div>
-            </article>
-        </section>
-
-        <aside class="home-note reveal-card" aria-labelledby="evolution-title">
-            <div class="note-icon" aria-hidden="true">＋</div>
-            <div>
-                <h2 id="evolution-title">Une structure prête à évoluer</h2>
-                <p>Les futurs parcours de certification seront ajoutés ici dans des rubriques séparées, une fois validés, afin de conserver une présentation claire et vérifiable.</p>
-            </div>
-        </aside>
-    </main>
-
-    <footer class="site-footer">
-        <p>&copy; 2026 Avci Semih. Tous droits réservés.</p>
-    </footer>
-
-    <script src="scripts/certifications.js"></script>
-</body>
-</html>
+<body class="inside"><a class="skip" href="#main">Aller au contenu</a>
+<header class="top wrap">
+ <a href="index.html" class="brand" aria-label="Semih Avci, accueil"><svg viewBox="0 0 78 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#f3f8fc" d="M40 3H16C9 3 4 8 4 14s4 10 11 10h10c4 0 3 5-1 5H5l-5 8h24c7 0 12-5 12-12 0-5-4-9-10-9H16c-4 0-3-5 1-5h18ZM31 37 51 3h8l14 34H62L54 15 41 37Z"/><circle cx="51" cy="33" r="4.5" fill="#50ede0"/></svg></a>
+ <nav id="nav" class="glass" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="competences.html">Compétences</a><a href="parcours.html" aria-current="page">Parcours</a><a href="apropos.html">À propos</a></nav>
+ <div class="controls"><a class="pill glass contact" href="contact.html"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a>
+ <button class="burger glass" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></header><main id="main"><div class="wrap inner"><div class="heading"><span class="kicker">Fortinet Training Institute</span><h1>Certifications<span class="dot">.</span></h1></div><a class="cert-row" href="certifications/fortinet-nse.html"><div><h2>Fortinet NSE 1 et 2</h2><p>Cybersécurité, cloud et pare-feu de nouvelle génération</p><span class="textlink">Consulter les deux certificats</span></div><img src="images/certifications/fortinet-nse1-semih-avci.png" alt=""></a></div></main><footer class="wrap"><div class="footer-links"><a href="experience.html">Expériences</a><a href="certifications.html">Certifications</a><a href="divers.html">Passions</a><a href="contact.html">Contact</a></div><div class="socials"><a href="https://github.com/semih-avci" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 6 1 12.1c0 4.9 3.1 9 7.5 10.5.5.1.7-.2.7-.5v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.2-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1 1.8-.5 3.8-.5 5.6 0 2.1-1.4 3-1.1 3-1.1.7 1.5.3 2.7.2 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.7.5C19.9 21 23 17 23 12.1 23 6 18.1 1 12 1Z"/></svg></a><a href="https://www.linkedin.com/in/semih-avci-b409b739b" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 2h14c2 0 3 1 3 3v14c0 2-1 3-3 3H5c-2 0-3-1-3-3V5c0-2 1-3 3-3Zm.4 8v9h3v-9Zm1.5-5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10.4 10v9h3v-5c0-2.6 3.1-2.8 3.1 0v5h3v-5.5c0-4.9-4.6-4.4-6.1-2.4V10Z"/></svg></a><a href="mailto:semih.avci@etu.uca.fr" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></div><small>© 2026 Semih Avci</small></footer></body></html>

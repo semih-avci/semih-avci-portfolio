@@ -1,216 +1,137 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Semih Avci, étudiant en BUT Réseaux et Télécommunications à l'IUT Clermont Auvergne.">
-    <title>Portfolio Semih Avci</title>
-    <link rel="stylesheet" href="themes/accueil.css?v=20261105-unifie">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        #gold-particles {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: -1; /* Reste derrière tout le reste */
-            pointer-events: none; /* Ne gêne pas les clics */
-            background: radial-gradient(circle at center, #111 0%, #050505 100%);
-        }
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semih Avci — Réseaux &amp; Cybersécurité</title>
+<meta name="description" content="Accueil — Portfolio de Semih Avci, étudiant en BUT Réseaux et Télécommunications, parcours cybersécurité, à l’IUT Clermont Auvergne.">
+<meta name="theme-color" content="#03070b"><link rel="icon" href="assets/sa.svg">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css"><script defer src="assets/site.js"></script>
+<script defer src="assets/globe.js"></script></head>
+<body class="home"><a class="skip" href="#main">Aller au contenu</a>
+<header class="top wrap">
+ <a href="index.html" class="brand" aria-label="Semih Avci, accueil"><svg viewBox="0 0 78 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#f3f8fc" d="M40 3H16C9 3 4 8 4 14s4 10 11 10h10c4 0 3 5-1 5H5l-5 8h24c7 0 12-5 12-12 0-5-4-9-10-9H16c-4 0-3-5 1-5h18ZM31 37 51 3h8l14 34H62L54 15 41 37Z"/><circle cx="51" cy="33" r="4.5" fill="#50ede0"/></svg></a>
+ <nav id="nav" class="glass" aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#apropos">À propos</a></nav>
+ <div class="controls"><a class="pill glass contact" href="contact.html"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a>
+ <button class="burger glass" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></header><main id="main"><section class="hero" aria-label="Présentation">
+<div class="stars"></div>
+<div class="stage wrap">
+<div class="intro">
+<a class="status" href="contact.html"><i></i>En recherche de stage <span>·</span> Avril 2027</a>
+<h1>Semih Avci<span class="dot">.</span></h1>
+<p class="role">Réseaux <span>&amp;</span> Cybersécurité</p>
+<p class="bio">Étudiant en deuxième année de BUT Réseaux et Télécommunications à l’IUT Clermont Auvergne.</p>
+<div class="actions"><a class="pill primary" href="#projets"><svg class="icon grid" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Voir mes projets</a><a class="pill glass" href="CV_AVCI_Semih.jpeg" download><svg class="icon download" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Mon CV</a></div>
+</div>
+<div class="visual"><canvas id="earth" tabindex="0" role="img" aria-label="Globe réseau en 3D. Faites-le pivoter par glissement ou avec les touches fléchées."></canvas></div>
+</div>
+<div class="hero-bottom wrap"><div class="location"><svg class="icon pin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Clermont-Ferrand, FR</div>
+<a class="discover" href="#projets"><svg class="icon mouse" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 7v4"/></svg>Défiler</a>
+<div class="side"><div class="socials"><a href="https://github.com/semih-avci" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 6 1 12.1c0 4.9 3.1 9 7.5 10.5.5.1.7-.2.7-.5v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.2-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1 1.8-.5 3.8-.5 5.6 0 2.1-1.4 3-1.1 3-1.1.7 1.5.3 2.7.2 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.7.5C19.9 21 23 17 23 12.1 23 6 18.1 1 12 1Z"/></svg></a><a href="https://www.linkedin.com/in/semih-avci-b409b739b" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 2h14c2 0 3 1 3 3v14c0 2-1 3-3 3H5c-2 0-3-1-3-3V5c0-2 1-3 3-3Zm.4 8v9h3v-9Zm1.5-5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10.4 10v9h3v-5c0-2.6 3.1-2.8 3.1 0v5h3v-5.5c0-4.9-4.6-4.4-6.1-2.4V10Z"/></svg></a><a href="mailto:semih.avci@etu.uca.fr" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></div><button type="button" class="glass" id="motion" aria-label="Mettre en pause"><svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M8 5v14M16 5v14"/></svg><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M7 4v16l12-8Z"/></svg></button></div>
+</div></section><section class="block wrap" id="projets"><div class="row"><div class="heading"><span class="kicker">Sélection</span><h2>Projets<span class="dot">.</span></h2></div><a class="pill glass" href="projets.html">Tous les projets</a></div><div class="projects"><a href="projets/projet-pharmasante.html" data-category="Réseaux" class="project reveal"><div class="art"><img loading="lazy" src="assets/pharmasante.svg" alt=""></div><div class="project-copy"><span class="kicker">Réseaux</span><h3>PharmaSanté</h3><p>Conception en équipe du réseau d’une entreprise fictive. J’ai relié les VLAN et configuré les accès aux services internes.</p><small>Cisco · Stormshield · Active Directory</small></div></a><a href="projets/projet-cyberskills.html" data-category="Développement" class="project reveal"><div class="art"><img loading="lazy" src="assets/cyberskills.svg" alt=""></div><div class="project-copy"><span class="kicker">Développement</span><h3>CyberSkills</h3><p>Une plateforme pour suivre les cours, remettre des projets et corriger les travaux selon le rôle de chaque utilisateur.</p><small>PHP · MySQL · Chart.js</small></div></a><a href="projets/projet-telecoms.html" data-category="Télécoms" class="project reveal"><div class="art"><img loading="lazy" src="assets/telecoms.svg" alt=""></div><div class="project-copy"><span class="kicker">Télécoms</span><h3>Signaux et transmissions</h3><p>Du signal analogique aux échantillons numériques, trois expériences pour comparer les calculs aux mesures sur le banc.</p><small>Radiofréquences · Spectre · Shannon</small></div></a></div></section><section class="block wrap" id="competences"><div class="row"><div class="heading"><span class="kicker">Pratique</span><h2>Compétences<span class="dot">.</span></h2></div><a class="pill glass" href="competences.html">Voir le détail</a></div><details class="fold"><summary><span>Réseaux et télécommunications</span><small></small></summary><div class="foldbody"><p>Matériel Cisco & Routage · Adressage IPv4 & IPv6 · Téléphonie sur IP (ToIP) · Analyse de Trame & Cybersécurité · Services Réseaux (Linux) · Équipements Télécoms</p></div></details><details class="fold"><summary><span>Systèmes et virtualisation</span><small></small></summary><div class="foldbody"><p>Bash & Environnement Linux · Windows Server & Active Directory · Docker & VirtualBox</p></div></details><details class="fold"><summary><span>Développement et données</span><small></small></summary><div class="foldbody"><p>Programmation Python · Langage C & Architecture matérielle  · Bases de Données (SQL) · HTML5 · CSS3 & Flexbox/Grid · JavaScript</p></div></details></section><section class="block wrap" id="parcours"><div class="row"><div class="heading"><span class="kicker">Formation</span><h2>Parcours<span class="dot">.</span></h2></div><a class="pill glass" href="parcours.html">Formation et expériences</a></div><details class="fold"><summary><span>BUT Réseaux et Télécommunications</span><small>Depuis 2025</small></summary><div class="foldbody"><div class="panel-content">
 
-        .cursor-glow {
-            position: fixed;
-            width: 400px;
-            height: 400px;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0) 70%);
-            border-radius: 50%;
-            pointer-events: none;
-            transform: translate(-50%, -50%);
-            z-index: 0;
-            transition: opacity 0.3s ease;
-            mix-blend-mode: screen;
-        }
 
-        .btn-primary, .btn-cv-desktop {
-            position: relative;
-            overflow: hidden;
-        }
-        .ripple {
-            position: absolute;
-            border-radius: 50%;
-            transform: scale(0);
-            animation: ripple-effect 0.6s linear;
-            background-color: rgba(255, 255, 255, 0.4);
-        }
-        @keyframes ripple-effect {
-            to { transform: scale(4); opacity: 0; }
-        }
+<div class="info-grid">
+<div class="info-box"><strong>Établissement</strong><span>IUT Clermont Auvergne (Aubière)</span></div>
+<div class="info-box"><strong>Année</strong><span>2025 - Présent</span></div>
+<div class="info-box"><strong>Obtention</strong><span>En cours (2ᵉ année, parcours cybersécurité)</span></div>
+<div class="info-box"><strong>Formation</strong><span>BUT R&amp;T - Formation</span></div>
+<div class="info-box"><strong>Statut</strong><span>Étudiant</span></div>
+</div>
+<hr/>
+<h3>Objectif de la Formation</h3>
+<p>
+                            Le BUT R&amp;T est un cursus technologique en 3 ans qui forme des experts de l'infrastructure numérique. L'objectif est de maîtriser à la fois l'administration des réseaux (routage, sécurité, adressage), les télécommunications (téléphonie, signal) et la programmation informatique (bash, développement web, python).
+                        </p>
+<h3>Pourquoi l’IUT d’Aubière ?</h3>
+<p>
+                            J’ai choisi cet établissement pour sa façon d'équilibrer la théorie et la pratique. Contrairement à un cursus purement théorique, l'IUT d'Aubière met l'accent sur la pratique via des travaux pratiques sur du matériel physique et des projets (ici nommé SAÉ = Situation d'Apprentissage et d'Évaluation).
+                        </p>
+<p>
+                            Ce choix me permet de développer rapidement des compétences techniques : configuration de réseaux locaux, programmation en <strong>Python</strong>, ainsi que la gestion des systèmes sous <strong>Linux</strong>. C'est l'environnement idéal pour acquérir la rigueur technique nécessaire à ma carrière professionnelle.
+                        </p>
+<div class="highlight-text">
+<strong>Et maintenant ?</strong><br/>
+<span>
+                                Actuellement à la fin de mon 2ème semestre, j'ai développé une bonne expertise transverse. En réseaux et systèmes, je maîtrise le routage (RIP, EIGRP), la segmentation par VLANs, l'administration de domaines Active Directory (GPO, UO) ainsi que la conteneurisation avec Docker. 
+                                <br/><br/>
+                                Mon profil s'est enrichi d'une solide maîtrise de la Programmation Orientée Objet (POO) en Python et de la gestion de données via la conception et l'interrogation de bases de données relationnelles (SQL). Je possède également une bonne compréhension de l'architecture matérielle des systèmes et de la gestion logicielle des périphériques (pilotes, registre). Enfin, ma capacité d'analyse me permet de rédiger des documents professionnels structurés tels que des cahiers des charges fonctionnels.
+                                <br/><br/>
+                                Fort de ce profil polyvalent, je recherche un <strong>stage du 5 avril au 11 juin 2027</strong> pour contribuer à vos projets.
+                            </span>
+</div>
+</div></div></details><details class="fold"><summary><span>Licence Mathématiques et Informatique · L1</span><small>2024 - 2025</small></summary><div class="foldbody"><div class="panel-content">
 
-        .image-frame {
-            transition: transform 0.1s ease-out, box-shadow 0.3s ease;
-            transform-style: preserve-3d;
-        }
-        .hero-content {
-            position: relative;
-            z-index: 10;
-        }
-    </style>
-    <link rel="stylesheet" href="themes/navigation.css?v=20261105-unifie">
-    <script defer src="scripts/navigation.js?v=20261105-unifie"></script>
-</head>
-<body class="site-layout">
-    <canvas id="gold-particles"></canvas>
-    <div class="cursor-glow" id="cursorGlow"></div>
-    <nav class="navbar">
-        <a href="index.html" class="nav-brand">
-            <img src="images/logosemih.png" alt="Logo Avci Semih" class="nav-logo-img">
-        </a>
-        <input type="checkbox" id="nav-toggle" class="nav-toggle">
-        <label for="nav-toggle" class="nav-burger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
-        <div class="nav-links">
-            <a href="index.html" class="active">Accueil</a>
-            <a href="apropos.html">À propos</a>
-            <a href="parcours.html">Parcours</a>
-            <a href="experience.html">Expérience</a>
-            <a href="competences.html">Compétences</a>
-            <a href="projets.html">Projets</a>
-            <a href="certifications.html">Certifications</a>
-            <a href="divers.html">Divers</a>
-            <a href="contact.html">Contact</a>
-            <a href="CV_AVCI_Semih.jpeg" target="_blank" class="btn-cv-mobile">Mon CV</a>
-        </div>
-        <a href="CV_AVCI_Semih.jpeg" target="_blank" class="btn-cv-desktop">Mon CV</a>
-    </nav>
-    <main class="main-container home-container site-page">
-        <header class="page-header site-header">
-            <h1 class="page-title">Avci Semih</h1>
-            <p class="subtitle-instruction">Portfolio &middot; Réseaux &amp; Télécommunications</p>
-        </header>
-        <div class="hero-container">
-        <div class="hero-content">
-            <h2 class="subtitle">Étudiant en première année de BUT Réseaux et Télécommunications</h2>
-            <div class="description">
-                <p>Configuration et sécurisation des réseaux informatiques / Étude des fondamentaux de la transmission de l'information. Actuellement en formation à l'<strong>IUT Clermont Auvergne</strong>.</p>
-                <p class="availability">Disponible pour une alternance à partir de <i>septembre 2026</i></p>
-            </div>
-            <div class="hero-buttons">
-                <a href="contact.html" class="btn-primary">Prendre contact</a>
-                <a href="parcours.html" class="btn-text">Découvrir le parcours &rarr;</a>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="image-frame" id="tilt-image">
-                <img src="images/matete.jpeg" alt="Semih Avci" class="profile-pic-large">
-            </div>
-            <div class="frame-decor"></div>
-        </div>
-        </div>
-    </main>
-    <footer class="site-footer">
-        <p>&copy; 2026 Avci Semih. Tous droits réservés.</p>
-    </footer>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const tiltImage = document.getElementById('tilt-image');
-            if (window.matchMedia("(min-width: 768px)").matches) {
-                tiltImage.addEventListener('mousemove', (e) => {
-                    const rect = tiltImage.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    const rotateX = ((y - centerY) / centerY) * -15; 
-                    const rotateY = ((x - centerX) / centerX) * 15;
-                    tiltImage.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
-                    tiltImage.style.boxShadow = `${-rotateY}px ${rotateX}px 30px rgba(212, 175, 55, 0.4)`;
-                });
-                tiltImage.addEventListener('mouseleave', () => {
-                    tiltImage.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
-                    tiltImage.style.boxShadow = "0 10px 30px rgba(0, 0, 0, 0.5)";
-                });
-            }
-            const cursorGlow = document.getElementById('cursorGlow');
-            document.addEventListener('mousemove', (e) => {
-                cursorGlow.style.left = e.clientX + 'px';
-                cursorGlow.style.top = e.clientY + 'px';
-            });
-            const buttons = document.querySelectorAll('.btn-primary, .btn-cv-desktop');
-            buttons.forEach(btn => {
-                btn.addEventListener('click', function(e) {
-                    const rect = this.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const ripple = document.createElement('span');
-                    ripple.style.left = `${x}px`;
-                    ripple.style.top = `${y}px`;
-                    ripple.classList.add('ripple');
-                    this.appendChild(ripple);
-                    setTimeout(() => {
-                        ripple.remove();
-                    }, 600);
-                });
-            });
-            const canvas = document.getElementById('gold-particles');
-            const ctx = canvas.getContext('2d');
-            let particlesArray = [];
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-            window.addEventListener('resize', () => {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-            });
-            class Particle {
-                constructor() {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.size = Math.random() * 2;
-                    this.speedX = Math.random() * 0.5 - 0.25; 
-                    this.speedY = Math.random() * -1 - 0.2; 
-                    const colors = ['rgba(212, 175, 55, 0.8)', 'rgba(249, 229, 160, 0.6)', 'rgba(170, 140, 44, 0.5)'];
-                    this.color = colors[Math.floor(Math.random() * colors.length)];
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-                    if (this.y < 0) {
-                        this.y = canvas.height;
-                        this.x = Math.random() * canvas.width;
-                    }
-                    if (this.x < 0 || this.x > canvas.width) {
-                        this.speedX *= -1;
-                    }
-                }
-                draw() {
-                    ctx.fillStyle = this.color;
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-            }
-            function initParticles() {
-                particlesArray = [];
-                const numberOfParticles = Math.floor((canvas.width * canvas.height) / 15000);
-                for (let i = 0; i < numberOfParticles; i++) {
-                    particlesArray.push(new Particle());
-                }
-            }
-            function animateParticles() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                for (let i = 0; i < particlesArray.length; i++) {
-                    particlesArray[i].update();
-                    particlesArray[i].draw();
-                }
-                requestAnimationFrame(animateParticles);
-            }
-            initParticles();
-            animateParticles();
-        });
-    </script>
-</body>
-</html>
+<div class="info-grid">
+<div class="info-box"><strong>Établissement</strong><span>Université Clermont Auvergne (Aubière)</span></div>
+<div class="info-box"><strong>Année</strong><span>2024 - 2025</span></div>
+<div class="info-box"><strong>Niveau</strong><span>L1 (Parcours MI)</span></div>
+<div class="info-box"><strong>Obtention</strong><span>L1 Non Validée</span></div>
+</div>
+<hr/>
+<h3>Contenu Pédagogique : Semestre 1</h3>
+<p>Durant ce semestre, j'ai appris à programmer en python et j'ai découvert comment une machine traite l'information.</p>
+<div class="highlight-text">
+<strong>Informatique</strong><br/>
+<ul>
+<li><strong>Algorithmique &amp; Python :</strong> Apprentissage de la programmation structurée (boucles, fonctions, listes) et optimisation de codes complexes.</li>
+<li><strong>Architecture &amp; Binaire :</strong> Comprendre comment l'ordinateur transforme et stocke les données (textes, nombres) en langage binaire.</li>
+<li><strong>Initiation Système :</strong> Découverte du Shell, navigation en ligne de commande et manipulation de fichiers.</li>
+</ul>
+</div>
+<div class="highlight-text">
+<strong>Mathématiques &amp; Méthodologie</strong><br/>
+<ul>
+<li><strong>Outils Mathématiques :</strong> Apprendre à raisonner de façon logique pour résoudre des problèmes mathématiques récurrents.</li>
+<li><strong>MTU &amp; Bureautique :</strong> Méthodologie de travail universitaire, recherche documentaire et maîtrise des outils numériques comme Word et Excel.</li>
+</ul>
+</div>
+<h3>Contenu Pédagogique : Semestre 2</h3>
+<p>Le second semestre était axé sur la programmation bas niveau et le développement d'un projet :</p>
+<div class="highlight-text">
+<strong>Programmation Avancée &amp; Système</strong><br/>
+<ul>
+<li><strong>Programmation C :</strong> Gestion manuelle de la mémoire (allocation dynamique avec <code>malloc</code>, pointeurs), manipulation de structures et compilation avec <code>gcc</code></li>
+<li><strong>Algorithmique :</strong> Étude de la complexité des programmes et optimisation de ces derniers pour les rendre plus efficaces</li>
+<li><strong>Environnement Linux :</strong> Navigation dans les dossiers, gestion des fichiers et recherche de contenu dans les fichiers directement via le terminal.</li>
+</ul>
+</div>
+<div class="highlight-text">
+<strong>Projets &amp; Applications</strong><br/>
+<ul>
+<li>
+<strong>Projet Informatique :</strong>
+<a class="discrete-link" href="projets/projet-king-domino.html">Voir mon projet</a>
+</li>
+<li><strong>Anglais Scientifique :</strong> Pratique de l'anglais écrit et oral sur des thèmes scientifiques.</li>
+</ul>
+</div>
+<h3>Pourquoi ce parcours ?</h3>
+<p>Cette formation m'a apporté une grande <strong>rigueur scientifique</strong>. L'apprentissage du <strong>C et des pointeurs</strong> me permet aujourd'hui de mieux comprendre le fonctionnement interne des systèmes d'ordinateurs et des protocoles réseaux que j'étudie en BUT R&amp;T.</p>
+</div></div></details><details class="fold"><summary><span>Baccalauréat général</span><small>2024</small></summary><div class="foldbody"><div class="panel-content">
+
+
+<div class="info-grid">
+<div class="info-box"><strong>Lycée</strong><span>La Fayette (Aubière, 63170)</span></div>
+<div class="info-box"><strong>Année</strong><span>2024</span></div>
+<div class="info-box"><strong>Mention</strong><span>sans mention</span></div>
+</div>
+<hr/>
+<h3>Spécialités Choisies</h3>
+<p>Je me suis orienté vers un parcours au lycée axé sur les sciences mathématiques, informatiques et de l'ingénierie afin de préparer mes études supérieures en informatique :</p>
+<div class="highlight-text">
+<strong>Numérique et Sciences Informatiques (NSI)</strong><br/>
+                            Apprentissage de Python, du Web, du SQL ainsi que les bases de la manipulation d'un terminal Linux.
+                        </div>
+<div class="highlight-text">
+<strong>Sciences de l'Ingénieur (SI)</strong><br/>
+                            Analyse de systèmes mécaniques et électroniques, création de logiciels, programmation de robots.
+                        </div>
+<div class="highlight-text">
+<strong>Mathématiques</strong><br/>
+                            Raisonnement, résolution de problèmes mathématiques.
+                        </div>
+</div></div></details><a class="textlink" href="certifications/fortinet-nse.html">Mes certifications Fortinet NSE 1 et 2</a></section><section class="block wrap" id="apropos"><div class="heading"><span class="kicker">Profil</span><h2>À propos<span class="dot">.</span></h2></div><div class="about reveal"><img loading="lazy" src="images/matete.jpeg" alt="Semih Avci"><div><p>À 14 ans, j’ai commencé à m’intéresser à la cybersécurité. Aujourd’hui, à l’IUT Clermont Auvergne, je passe du schéma réseau au matériel, puis aux captures de trames pour vérifier ce qui circule réellement.</p>
+<p>Sur le projet <a href="projets/projet-pharmasante.html">PharmaSanté</a>, une route statique trop large a suffi à perturber le réseau. Pour rétablir l’accès au DNS de l’IUT, on a remplacé cette route en /16 par des routes en /24, une par VLAN.</p>
+<p>Je cherche un stage de dix semaines du <strong>5 avril au 11 juin 2027</strong>, avant de poursuivre en alternance.</p>
+<div class="actions"><a class="pill primary" href="contact.html"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a><a class="pill glass" href="CV_AVCI_Semih.jpeg" download><svg class="icon download" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Mon CV</a></div></div></div></section></main><footer class="wrap"><div class="footer-links"><a href="experience.html">Expériences</a><a href="certifications.html">Certifications</a><a href="divers.html">Passions</a><a href="contact.html">Contact</a></div><div class="socials"><a href="https://github.com/semih-avci" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 6 1 12.1c0 4.9 3.1 9 7.5 10.5.5.1.7-.2.7-.5v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.2-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1 1.8-.5 3.8-.5 5.6 0 2.1-1.4 3-1.1 3-1.1.7 1.5.3 2.7.2 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.7.5C19.9 21 23 17 23 12.1 23 6 18.1 1 12 1Z"/></svg></a><a href="https://www.linkedin.com/in/semih-avci-b409b739b" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 2h14c2 0 3 1 3 3v14c0 2-1 3-3 3H5c-2 0-3-1-3-3V5c0-2 1-3 3-3Zm.4 8v9h3v-9Zm1.5-5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10.4 10v9h3v-5c0-2.6 3.1-2.8 3.1 0v5h3v-5.5c0-4.9-4.6-4.4-6.1-2.4V10Z"/></svg></a><a href="mailto:semih.avci@etu.uca.fr" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></div><small>© 2026 Semih Avci</small></footer></body></html>

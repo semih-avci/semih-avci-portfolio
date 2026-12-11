@@ -1,88 +1,69 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Découvrez les différentes étapes de la création de ce portfolio : structuration du CSS avec des variables, mise en page avec Flexbox & Grid et animations en CSS, le tout avec un thème Royal & Luxueux.">
-    <meta name="keywords" content="Semih Avci, Portfolio, développement web HTML et CSS, variables CSS, Flexbox, Grid, Responsive Design, affichage mobile, design luxueux, animations CSS, accessibilité, design royal">
-    <title>Projet Portfolio Personnel - Design CSS & HTML - Semih Avci</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="../themes/projet-detail.css">
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Première version du portfolio · Semih Avci</title>
+<meta name="description" content="Première version du portfolio — Portfolio de Semih Avci, étudiant en BUT Réseaux et Télécommunications, parcours cybersécurité, à l’IUT Clermont Auvergne.">
+<meta name="theme-color" content="#03070b"><link rel="icon" href="../assets/sa.svg">
+<link rel="preload" href="../assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css"><script defer src="../assets/site.js"></script>
 </head>
-<body class="project-detail-body">
-
-    <canvas id="gold-particles"></canvas>
-    <div class="cursor-glow" id="cursorGlow"></div>
-
-    <div class="main-container">
-        
-        <header class="project-header-simple">
-            <div class="back-btn-container">
-                <a href="../projets.html" class="back-link ripple-btn">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <line x1="19" y1="12" x2="5" y2="12"></line>
-                        <polyline points="12 19 5 12 12 5"></polyline>
-                    </svg>
-                    Retour aux projets
-                </a>
-            </div>
-
-            <h1 class="page-title">Mon Portfolio<span class="dot">.</span></h1>
-            <span class="subtitle-instruction">Développement Web / Design CSS / Animations CSS</span>
-        </header>
-
-        <section class="featured-card tilt-card">
-            <h2 class="card-title">1. Contexte du Projet</h2>
-            <p class="card-text">
+<body class="inside"><a class="skip" href="#main">Aller au contenu</a>
+<header class="top wrap">
+ <a href="../index.html" class="brand" aria-label="Semih Avci, accueil"><svg viewBox="0 0 78 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#f3f8fc" d="M40 3H16C9 3 4 8 4 14s4 10 11 10h10c4 0 3 5-1 5H5l-5 8h24c7 0 12-5 12-12 0-5-4-9-10-9H16c-4 0-3-5 1-5h18ZM31 37 51 3h8l14 34H62L54 15 41 37Z"/><circle cx="51" cy="33" r="4.5" fill="#50ede0"/></svg></a>
+ <nav id="nav" class="glass" aria-label="Navigation principale"><a href="../index.html">Accueil</a><a href="../projets.html" aria-current="page">Projets</a><a href="../competences.html">Compétences</a><a href="../parcours.html">Parcours</a><a href="../apropos.html">À propos</a></nav>
+ <div class="controls"><a class="pill glass contact" href="../contact.html"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg>Me contacter</a>
+ <button class="burger glass" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg><svg class="icon close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></header><main id="main"><article class="wrap case"><div class="main-container">
+<header class="project-header-simple">
+<div class="back-btn-container">
+<a class="back-link ripple-btn" href="../projets.html">Tous les projets</a>
+</div>
+<h1 class="page-title">Première version du portfolio</h1>
+<span class="subtitle-instruction">Développement Web / Design CSS / Animations CSS</span>
+</header>
+<section class="featured-card tilt-card">
+<h2 class="card-title">Contexte du Projet</h2>
+<p class="card-text">
                 Ce projet a été réalisé cette année dans le cadre scolaire. La consigne était claire : concevoir et développer notre propre site web portfolio pour nous présenter.
-                <br><br>
-                <strong>La contrainte technique majeure :</strong><br>
+                <br/><br/>
+<strong>La contrainte technique majeure :</strong><br/>
                 Tout devait être codé <strong>à la main</strong> uniquement en <strong>HTML et CSS</strong>, sans utiliser de modèles pré-définis.
-                <br><br>
-                <strong>L'objectif :</strong><br>
-                Prouver notre maîtrise des bases fondamentales du web (positionnement des textes, images, logos) et créer un thème unique (qui est pour mon cas un thème Royal & Luxueux).
+                <br/><br/>
+<strong>L'objectif :</strong><br/>
+                Prouver notre maîtrise des bases fondamentales du web (positionnement des textes, images, logos) et créer un thème unique (qui est pour mon cas un thème Royal &amp; Luxueux).
             </p>
-        </section>
-
-        <section class="work-section">
-            <div class="featured-card tilt-card" style="margin-bottom: 30px;">
-                <h2 class="card-title">2. Travail Fourni</h2>
-                <div class="card-text">
-                    J'ai abordé ce projet comme un véritable projet professionnel. J'ai commencé par définir un thème Royal & Luxueux ainsi que les polices que j'allais utiliser avant de structurer le code.
-                    <br><br>
-                    <strong>Mon organisation :</strong>
-                    <ul style="margin-top: 10px; margin-left: 20px; line-height: 1.8;">
-                        <li><strong>Design Web :</strong> Création de variables CSS dans la partie ":root" pour avoir accès à une sorte de palettes comme la gestion des couleurs et des polices sur toutes les pages.</li>
-                        <li><strong>Structure Sémantique :</strong> Utilisation rigoureuse des balises HTML5 (`nav`, `header`, `section`) pour l'accessibilité et le référencement.</li>
-                        <li><strong>Animations :</strong> Développement d'effets visuels fluides (apparitions, survols) en CSS pur pour dynamiser l'interface sans JavaScript lourd.</li>
-                    </ul>
-                </div>
-                <div class="tech-tags">
-                    <span>HTML5 Sémantique</span>
-                    <span>CSS3 Avancé</span>
-                    <span>Flexbox & Grid</span>
-                    <span>Responsive Design</span>
-                </div>
-            </div>
-
-            <div class="code-modules-container">
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie A : Architecture CSS (Variables) <span class="badge-me">DESIGN</span></h3>
-                            <p style="margin-top:5px; font-style:italic; font-size:0.9rem; color:#a0a0a0;">Définition de la charte graphique "Ultimate Gold" via les variables CSS. (Cliquer pour dérouler)</p>
-                        </summary>
-                        
-                        <div class="code-window">
-                            <div class="explanation-box">
-                                <strong>Extrait de <code>themes/projets.css</code> :</strong> L'utilisation de <code>:root</code> me permet de modifier le thème (couleurs, polices, ombres) sur l'ensemble du site en changeant une seule valeur.
+</section>
+<section class="work-section">
+<div class="featured-card tilt-card">
+<h2 class="card-title">Travail Fourni</h2>
+<div class="card-text">
+                    J'ai abordé ce projet comme un véritable projet professionnel. J'ai commencé par définir un thème Royal &amp; Luxueux ainsi que les polices que j'allais utiliser avant de structurer le code.
+                    <br/><br/>
+<strong>Mon organisation :</strong>
+<ul>
+<li><strong>Design Web :</strong> Création de variables CSS dans la partie ":root" pour avoir accès à une sorte de palettes comme la gestion des couleurs et des polices sur toutes les pages.</li>
+<li><strong>Structure Sémantique :</strong> Utilisation rigoureuse des balises HTML5 (`nav`, `header`, `section`) pour l'accessibilité et le référencement.</li>
+<li><strong>Animations :</strong> Développement d'effets visuels fluides (apparitions, survols) en CSS pur pour dynamiser l'interface sans JavaScript lourd.</li>
+</ul>
+</div>
+<div class="tech-tags">
+<span>HTML5 Sémantique</span>
+<span>CSS3 Avancé</span>
+<span>Flexbox &amp; Grid</span>
+<span>Responsive Design</span>
+</div>
+</div>
+<div class="code-modules-container">
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie A : Architecture CSS (Variables) <span class="badge-me">DESIGN</span></h3>
+<p>Définition de la charte graphique "Ultimate Gold" via les variables CSS. (Cliquer pour dérouler)</p>
+</summary>
+<div class="code-window">
+<div class="explanation-box">
+<strong>Extrait de <code>themes/projets.css</code> :</strong> L'utilisation de <code>:root</code> me permet de modifier le thème (couleurs, polices, ombres) sur l'ensemble du site en changeant une seule valeur.
                             </div>
-                            <pre><code class="language-css">
+<pre><code class="language-css">
 :root {
     <span class="code-comment">/* --- COULEURS DE FOND --- */</span>
     <span class="code-comment">/* J'utilise un noir très profond mais pas pur (#000) pour plus de douceur */</span>
@@ -109,22 +90,20 @@
     <span class="code-comment">/* Police sans empattement pour la lisibilité du texte courant */</span>
     --font-sans: 'Montserrat', sans-serif;   
 }</code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie B : Structure Sémantique <span class="badge-me">HTML5</span></h3>
-                            <p style="margin-top:5px; font-style:italic; font-size:0.9rem; color:#a0a0a0;">Architecture de la page d'Accueil (Navigation & Hero). (Cliquer pour dérouler)</p>
-                        </summary>
-
-                        <div class="code-window">
-                            <div class="explanation-box">
-                                <strong>Extrait de <code>portfolio.html</code> :</strong> J'utilise les balises sémantiques <code>nav</code> et <code>header</code> pour que le site soit bien structuré pour les moteurs de recherche (SEO).
+</div>
+</details>
+</div>
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie B : Structure Sémantique <span class="badge-me">HTML5</span></h3>
+<p>Architecture de la page d'Accueil (Navigation &amp; Hero). (Cliquer pour dérouler)</p>
+</summary>
+<div class="code-window">
+<div class="explanation-box">
+<strong>Extrait de <code>portfolio.html</code> :</strong> J'utilise les balises sémantiques <code>nav</code> et <code>header</code> pour que le site soit bien structuré pour les moteurs de recherche (SEO).
                             </div>
-                            <pre><code class="language-html">
+<pre><code class="language-html">
 <span class="code-comment">&lt;!-- 1. BARRE DE NAVIGATION FIXE --&gt;</span>
 <span class="code-comment">&lt;!-- La balise &lt;nav&gt; indique aux moteurs de recherche qu'il s'agit des liens principaux --&gt;</span>
 &lt;nav class="navbar"&gt;
@@ -155,28 +134,26 @@
         &lt;span class="greeting"&gt;Portfolio&lt;/span&gt;
         &lt;h1 class="main-title"&gt;Avci Semih&lt;span class="dot"&gt;.&lt;/span&gt;&lt;/h1&gt;
         
-        &lt;h2 class="subtitle"&gt;Étudiant en BUT Réseaux & Télécoms&lt;/h2&gt;
+        &lt;h2 class="subtitle"&gt;Étudiant en BUT Réseaux &amp; Télécoms&lt;/h2&gt;
         
         <span class="code-comment">&lt;!-- Description courte et impactante --&gt;</span>
         &lt;div class="description"&gt;...&lt;/div&gt;
     &lt;/div&gt;
 &lt;/div&gt;</code></pre>
-                        </div>
-                    </details>
-                </div>
-
-                <div class="code-module my-module">
-                    <details>
-                        <summary class="module-header header-highlight">
-                            <h3 class="text-highlight">Partie C : Animations & Interactivité <span class="badge-me">CSS3</span></h3>
-                            <p style="margin-top:5px; font-style:italic; font-size:0.9rem; color:#a0a0a0;">Création d'effets fluides sans JavaScript. (Cliquer pour dérouler)</p>
-                        </summary>
-
-                        <div class="code-window">
-                            <div class="explanation-box">
-                                <strong>Extrait de <code>themes/projets.css</code> :</strong> J'utilise <code>@keyframes</code> pour l'apparition douce des éléments (`fadeUp`) et les pseudo-classes `:hover` pour réagir au survol de la souris.
+</div>
+</details>
+</div>
+<div class="code-module my-module">
+<details>
+<summary class="module-header header-highlight">
+<h3 class="text-highlight">Partie C : Animations &amp; Interactivité <span class="badge-me">CSS3</span></h3>
+<p>Création d'effets fluides sans JavaScript. (Cliquer pour dérouler)</p>
+</summary>
+<div class="code-window">
+<div class="explanation-box">
+<strong>Extrait de <code>themes/projets.css</code> :</strong> J'utilise <code>@keyframes</code> pour l'apparition douce des éléments (`fadeUp`) et les pseudo-classes `:hover` pour réagir au survol de la souris.
                             </div>
-                            <pre><code class="language-css">
+<pre><code class="language-css">
 <span class="code-comment">/* 1. DÉFINITION DE L'ANIMATION 'FADE UP' */</span>
 <span class="code-comment">/* L'élément part de 30px plus bas et remonte en devenant opaque */</span>
 @keyframes fadeUp { 
@@ -208,201 +185,35 @@
     <span class="code-comment">/* Changement de fond pour un or plus clair */</span>
     background: linear-gradient(135deg, #fff7cc 0%, #d4af37 100%);
 }</code></pre>
-                        </div>
-                    </details>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="featured-card tilt-card" style="margin-top: 60px;">
-            <h2 class="card-title">3. Difficultés Rencontrées</h2>
-            <p class="card-text">
-                <strong>1. Le Responsive Design sans bibliothèque(s) :</strong><br>
+</div>
+</details>
+</div>
+</div>
+</section>
+<section class="featured-card tilt-card">
+<h2 class="card-title">Difficultés Rencontrées</h2>
+<p class="card-text">
+<strong>1. Le Responsive Design sans bibliothèque(s) :</strong><br/>
                 Rendre le site compatible sur mobile a été le plus grand défi. J'ai dû gérer moi-même les affichage pour empiler les éléments de la barre de navigation et redimensionner les titres sur les petits écrans.
-                <br><br>
-                <strong>2. L'organisation du CSS :</strong><br>
+                <br/><br/>
+<strong>2. L'organisation du CSS :</strong><br/>
                 Avec beaucoup de styles différents (boutons, cartes, fenêtres de code), le code CSS devenait long. J'ai appris à organiser mes fichiers par thème (`themes/projets.css`, `themes/accueil.css`) et selon les noms de leur code HTML pour éviter les "bugs" et ne pas me perdre.
-                <br><br>
-                <strong>3. L'équilibre du Design :</strong><br>
-                Avoir un design "Royal & Luxueux" est risqué : si les couleurs sont mal dosées, le site peut devenir illisible. J'ai passé beaucoup de temps à ajuster les contrastes et les ombres pour garder une belle esthétique.
+                <br/><br/>
+<strong>3. L'équilibre du Design :</strong><br/>
+                Avoir un design "Royal &amp; Luxueux" est risqué : si les couleurs sont mal dosées, le site peut devenir illisible. J'ai passé beaucoup de temps à ajuster les contrastes et les ombres pour garder une belle esthétique.
             </p>
-        </section>
-
-        <section class="featured-card tilt-card">
-            <h2 class="card-title">4. Résultats</h2>
-            <p class="card-text">
-                <strong>Le produit final :</strong><br>
+</section>
+<section class="featured-card tilt-card">
+<h2 class="card-title">Résultats</h2>
+<p class="card-text">
+<strong>Le produit final :</strong><br/>
                 Vous êtes en train de naviguer dessus ! Le site est entièrement fonctionnel, et présente mes projets de manière claire. Il reflète ma capacité à construire une interface web complète.
-                <br><br>
-                <strong>Compétences acquises :</strong><br>
+                <br/><br/>
+<strong>Compétences acquises :</strong><br/>
                 Ce projet m'a permis de comprendre comment les sites sont construits derrière nos écrans. Je maîtrise désormais le CSS (Flexbox, Grid), la gestion des variables CSS et l'importance d'une structure de fichiers claire et commentée.
             </p>
-        </section>
-
-        <div class="project-footer">
-            <a href="../projets.html" class="btn-cv ripple-btn">Retour aux projets</a>
-        </div>
-
-    </div>
-    
-<footer class="site-footer">
-    <p>&copy; 2026 Avci Semih. Tous droits réservés.</p>
-</footer>
-
-<script>
-    document.addEventListener('DOMContentLoaded', () => {
-
-        /* 1. LUEUR DU CURSEUR */
-        const cursorGlow = document.getElementById('cursorGlow');
-        const mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
-        
-        if(cursorGlow) {
-            document.addEventListener('mousemove', (e) => {
-                mouse.x = e.clientX;
-                mouse.y = e.clientY;
-                cursorGlow.style.left = mouse.x + 'px';
-                cursorGlow.style.top = mouse.y + 'px';
-            });
-        }
-
-        /* 2. EFFET 3D PARALLAX SUR LES CARTES */
-        const tiltCards = document.querySelectorAll('.tilt-card');
-        if (window.matchMedia("(min-width: 900px)").matches) {
-            tiltCards.forEach(card => {
-                card.addEventListener('mousemove', (e) => {
-                    const rect = card.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const centerX = rect.width / 2;
-                    const centerY = rect.height / 2;
-                    
-                    const rotateX = ((y - centerY) / centerY) * -3; 
-                    const rotateY = ((x - centerX) / centerX) * 3;
-
-                    card.style.transform = `perspective(1500px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.01, 1.01, 1.01)`;
-                    card.style.transition = 'none';
-                    card.style.zIndex = '20';
-                    card.style.borderColor = "rgba(212, 175, 55, 0.6)";
-                    card.style.boxShadow = `${-rotateY * 2}px ${rotateX * 2 + 20}px 40px rgba(0, 0, 0, 0.9), 0 0 30px rgba(212, 175, 55, 0.15)`;
-                });
-
-                card.addEventListener('mouseleave', () => {
-                    card.style.transform = `perspective(1500px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
-                    card.style.transition = 'transform 0.5s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.5s ease, border-color 0.5s ease';
-                    card.style.zIndex = '1';
-                    card.style.borderColor = "rgba(212, 175, 55, 0.3)";
-                    card.style.boxShadow = `0 28px 58px rgba(0, 0, 0, 0.8)`;
-                });
-            });
-        }
-
-        /* 3. EFFET RIPPLE SUR LES BOUTONS */
-        const buttons = document.querySelectorAll('.ripple-btn');
-        buttons.forEach(btn => {
-            btn.addEventListener('click', function(e) {
-                const rect = this.getBoundingClientRect();
-                const x = e.clientX - rect.left;
-                const y = e.clientY - rect.top;
-                const ripple = document.createElement('span');
-                ripple.style.left = `${x}px`;
-                ripple.style.top = `${y}px`;
-                ripple.className = 'ripple';
-                this.appendChild(ripple);
-                setTimeout(() => ripple.remove(), 600);
-            });
-        });
-
-        /* 4. CONSTELLATION DORÉE / RÉSEAU DYNAMIQUE (LE TRUC MAGIQUE) */
-        const canvas = document.getElementById('gold-particles');
-        if(canvas) {
-            const ctx = canvas.getContext('2d');
-            let particlesArray = [];
-
-            function resizeCanvas() {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-            }
-            window.addEventListener('resize', resizeCanvas);
-            resizeCanvas();
-
-            class Particle {
-                constructor() {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.size = Math.random() * 2 + 0.5; 
-                    this.speedX = (Math.random() - 0.5) * 1.5; 
-                    this.speedY = (Math.random() - 0.5) * 1.5;   
-                    this.color = 'rgba(212, 175, 55, 0.8)';
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-
-                    // Rebond sur les bords
-                    if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
-                    if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
-
-                    // Interaction avec la souris (les particules fuient légèrement)
-                    let dx = mouse.x - this.x;
-                    let dy = mouse.y - this.y;
-                    let distance = Math.sqrt(dx * dx + dy * dy);
-                    if (distance < 100) {
-                        this.x -= dx / 20;
-                        this.y -= dy / 20;
-                    }
-                }
-                draw() {
-                    ctx.fillStyle = this.color;
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-            }
-
-            function initParticles() {
-                particlesArray = [];
-                // Un nombre de particules adapté à l'écran pour garder l'effet de constellation propre
-                const numberOfParticles = Math.floor((canvas.width * canvas.height) / 10000);
-                for (let i = 0; i < numberOfParticles; i++) {
-                    particlesArray.push(new Particle());
-                }
-            }
-
-            // Dessine les lignes entre les particules proches
-            function connect() {
-                let opacityValue = 1;
-                for (let a = 0; a < particlesArray.length; a++) {
-                    for (let b = a; b < particlesArray.length; b++) {
-                        let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x))
-                                     + ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
-                        if (distance < (canvas.width / 10) * (canvas.height / 10)) {
-                            opacityValue = 1 - (distance / 15000);
-                            ctx.strokeStyle = 'rgba(212, 175, 55, ' + opacityValue + ')';
-                            ctx.lineWidth = 1;
-                            ctx.beginPath();
-                            ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
-                            ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
-                            ctx.stroke();
-                        }
-                    }
-                }
-            }
-
-            function animateParticles() {
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-                for (let i = 0; i < particlesArray.length; i++) {
-                    particlesArray[i].update();
-                    particlesArray[i].draw();
-                }
-                connect();
-                requestAnimationFrame(animateParticles);
-            }
-
-            initParticles();
-            animateParticles();
-        }
-    });
-</script>
-</body>
-</html>
+</section>
+<div class="project-footer">
+<a class="btn-cv ripple-btn" href="../projets.html">Retour aux projets</a>
+</div>
+</div></article></main><footer class="wrap"><div class="footer-links"><a href="../experience.html">Expériences</a><a href="../certifications.html">Certifications</a><a href="../divers.html">Passions</a><a href="../contact.html">Contact</a></div><div class="socials"><a href="https://github.com/semih-avci" aria-label="GitHub" title="GitHub"><svg class="icon github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1C5.9 1 1 6 1 12.1c0 4.9 3.1 9 7.5 10.5.5.1.7-.2.7-.5v-2.2c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.3.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.5 0-1.2.4-2.2 1.1-3-.1-.2-.5-1.4.1-2.9 0 0 .9-.3 3.1 1.1 1.8-.5 3.8-.5 5.6 0 2.1-1.4 3-1.1 3-1.1.7 1.5.3 2.7.2 2.9.7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.2-5.1 5.5.4.4.8 1.1.8 2.1v3.1c0 .3.2.6.7.5C19.9 21 23 17 23 12.1 23 6 18.1 1 12 1Z"/></svg></a><a href="https://www.linkedin.com/in/semih-avci-b409b739b" aria-label="LinkedIn" title="LinkedIn"><svg class="icon linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M5 2h14c2 0 3 1 3 3v14c0 2-1 3-3 3H5c-2 0-3-1-3-3V5c0-2 1-3 3-3Zm.4 8v9h3v-9Zm1.5-5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM10.4 10v9h3v-5c0-2.6 3.1-2.8 3.1 0v5h3v-5.5c0-4.9-4.6-4.4-6.1-2.4V10Z"/></svg></a><a href="mailto:semih.avci@etu.uca.fr" aria-label="E-mail" title="E-mail"><svg class="icon mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a></div><small>© 2026 Semih Avci</small></footer></body></html>
